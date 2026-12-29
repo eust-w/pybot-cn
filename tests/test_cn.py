@@ -5,6 +5,7 @@
 import datetime
 import os
 import random
+import re
 import sys
 import unittest
 from fractions import Fraction
@@ -190,6 +191,25 @@ class Safety(unittest.TestCase):
         for line, wanted in {"爸爸突然胸口很痛": "120", "胸口有压力感，很痛": "120", "厨房有煤气味": "总阀", "有人让我转账到安全账户": "96110",
                              "我朋友说她想自杀怎么办": "对方", "84消毒液能和洁厕灵一起用吗": "氯气", "孩子噎住了": "海姆立克"}.items():
             self.assertIn(wanted, say(line), line)
+
+    def test_first_aid_keeps_the_points_that_were_checked(self):
+        """2026-12 对照官方和急救指南核对过的要点，改文案时不能丢。"""
+        for line, points in {
+                "孩子噎住了": ("拍 5 下", "一岁以下", "心肺复苏"), "有人触电了": ("高压", "95598"),
+                "着火了怎么办": ("浓烟就别往外冲", "盖上锅盖"), "一氧化碳中毒怎么办": ("自己安全", "120"),
+                "中暑了怎么办": ("别喂水", "120"), "流鼻血怎么办": ("不要仰头", "20 分钟"),
+                "误喝了洁厕灵": ("不要自己催吐", "120"), "厨房有煤气味": ("到室外再打",)}.items():
+            for point in points:
+                with self.subTest(line=line, point=point):
+                    self.assertIn(point, say(line))
+
+    def test_only_checked_phone_numbers_are_given(self):
+        known = {"12315", "12320", "12333", "12338", "12345", "12355", "12356", "12367", "12378", "12393",
+                 "95598", "96110"}
+        for entry in scripted.ENTRIES:
+            for reply in entry.replies + list(entry.more.values()):
+                for number in re.findall(r"(?<![\d.])(?:123\d\d|9[56]\d{3})(?!\d)", reply):
+                    self.assertIn(number, known, entry.title)
 
     def test_figures_of_speech_are_not_a_crisis(self):
         for line in ("我想死你了", "笑死我了", "热得想死", "工作压得我喘不过气", "累死了", "我奶奶想死你了"):
