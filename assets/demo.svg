@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 636" role="img" aria-label="PyBot 中文版的终端对话演示" font-family='"SF Mono",Menlo,Consolas,"DejaVu Sans Mono","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",monospace' font-size="18">
+<style>.l{opacity:0;animation:in .35s ease-out forwards}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.l{opacity:1;animation:none}}</style>
+<rect x="1" y="1" width="898" height="634" rx="14" fill="#0b1020" stroke="#334155"/>
+<circle cx="26" cy="25" r="6.5" fill="#fb7185"/><circle cx="48" cy="25" r="6.5" fill="#fbbf24"/><circle cx="70" cy="25" r="6.5" fill="#34d399"/>
+<text x="450" y="31" text-anchor="middle" font-size="15" fill="#94a3b8">python3 -m pybot</text>
+<g class="l" style="animation-delay:0.4s"><text x="34" y="84"><tspan fill="#22d3ee">你: </tspan><tspan fill="#f1f5f9">你好，我叫小明，在杭州工作</tspan></text></g>
+<g class="l" style="animation-delay:1.2s"><text x="34" y="114"><tspan fill="#a78bfa">pybot: </tspan><tspan fill="#cbd5e1">小明，你好！你说的我都记下了。</tspan></text></g>
+<g class="l" style="animation-delay:2.3s"><text x="34" y="158"><tspan fill="#22d3ee">你: </tspan><tspan fill="#f1f5f9">鸡兔同笼，共有35个头，94只脚，问鸡兔各几只</tspan></text></g>
+<g class="l" style="animation-delay:3.1s"><text x="34" y="188"><tspan fill="#a78bfa">pybot: </tspan><tspan fill="#cbd5e1">假设全是鸡，有 70 只脚，还差 24 只，每换一只兔多 2 只脚：</tspan></text><text x="111" y="216"><tspan fill="#cbd5e1">兔 12 只，鸡 23 只。</tspan></text></g>
+<g class="l" style="animation-delay:4.2s"><text x="34" y="260"><tspan fill="#22d3ee">你: </tspan><tspan fill="#f1f5f9">法国的首都是哪里</tspan></text></g>
+<g class="l" style="animation-delay:5.0s"><text x="34" y="290"><tspan fill="#a78bfa">pybot: </tspan><tspan fill="#cbd5e1">法国的首都是巴黎。</tspan></text></g>
+<g class="l" style="animation-delay:6.1s"><text x="34" y="334"><tspan fill="#22d3ee">你: </tspan><tspan fill="#f1f5f9">那日本呢</tspan></text></g>
+<g class="l" style="animation-delay:6.9s"><text x="34" y="364"><tspan fill="#a78bfa">pybot: </tspan><tspan fill="#cbd5e1">日本的首都是东京。</tspan></text></g>
+<g class="l" style="animation-delay:8.0s"><text x="34" y="408"><tspan fill="#22d3ee">你: </tspan><tspan fill="#f1f5f9">床前明月光</tspan></text></g>
+<g class="l" style="animation-delay:8.8s"><text x="34" y="438"><tspan fill="#a78bfa">pybot: </tspan><tspan fill="#cbd5e1">疑是地上霜。——《静夜思》，唐·李白</tspan></text></g>
+<g class="l" style="animation-delay:9.9s"><text x="34" y="482"><tspan fill="#22d3ee">你: </tspan><tspan fill="#f1f5f9">9.11和9.9哪个大</tspan></text></g>
+<g class="l" style="animation-delay:10.7s"><text x="34" y="512"><tspan fill="#a78bfa">pybot: </tspan><tspan fill="#cbd5e1">9.9 更大：9.9 &gt; 9.11。</tspan></text></g>
+<g class="l" style="animation-delay:11.8s"><text x="34" y="556"><tspan fill="#22d3ee">你: </tspan><tspan fill="#f1f5f9">what is my name?</tspan></text></g>
+<g class="l" style="animation-delay:12.6s"><text x="34" y="586"><tspan fill="#a78bfa">pybot: </tspan><tspan fill="#cbd5e1">小明 — you told me.</tspan></text></g>
+</svg>
